@@ -1,4 +1,4 @@
-name: Jobse st
+name: Jobs test
 on: workflow_dispatch
 jobs:
   validate-html:
@@ -20,7 +20,7 @@ jobs:
         run: test -f script.js
 
   validate-code:
-    needs: [validate-html, validate-js]
+    # needs: [validate-html, validate-js]
     runs-on: Ubuntu-latest
     steps:
       - name: get-repo-code
